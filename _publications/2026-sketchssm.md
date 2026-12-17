@@ -2,13 +2,12 @@
 layout: single
 title: "SketchSSM: Write to the Full State, Read from a Compact Sketch"
 date: 2026-09-27
-year: 2026
+year: 2027
 order: 10
 hide_date: true
-category: "workshop"
-venue: "NeurIPS 2026 LCFM Workshop"
-highlight: "Oral"
-status: "Extended version under review."
+category: "conference"
+venue: "ICLR 2027"
+status: "NeurIPS 2026 LCFM Workshop (Oral)"
 paperurl: "https://arxiv.org/abs/2609.33051"
 thumbnail_label: "SketchSSM"
 thumbnail: "/images/publications/sketchssm-figure4.png"
@@ -28,8 +27,8 @@ author_notes:
       - "Jae W. Lee"
 ---
 
-*NeurIPS 2026 LCFM Workshop* (**Oral**) <br>
-Extended version under review.
+*ICLR 2027* <br>
+*NeurIPS 2026 LCFM Workshop* (**Oral**)
 
 Omin Kwon, **JoongWon Shin**, Minseo Kim, Kurt Keutzer, Sehoon Kim<sup>*</sup>, and Jae W. Lee<sup>*</sup>.
 
